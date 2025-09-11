@@ -6,7 +6,6 @@
 			"description": "Default Uncontrolled Changelist",
 			"files": [
 				"C:/Users/jhona/OneDrive/Documentos/GitHub/Programacion-de-Materiales/Materiales/Content/StarterContent/HDRI/HDRI_Epic_Courtyard_Daylight.uasset",
-				"C:/Users/jhona/OneDrive/Documentos/GitHub/Programacion-de-Materiales/Materiales/Content/M_SimplePBR.uasset",
 				"C:/Users/jhona/OneDrive/Documentos/GitHub/Programacion-de-Materiales/Materiales/Content/PistolaCharretoons/M_SimplePBR.uasset",
 				"C:/Users/jhona/OneDrive/Documentos/GitHub/Programacion-de-Materiales/Materiales/Content/PistolaCharretoons/MF_tilinig.uasset",
 				"C:/Users/jhona/OneDrive/Documentos/GitHub/Programacion-de-Materiales/Materiales/Content/Main.umap",
@@ -16,7 +15,9 @@
 				"C:/Users/jhona/OneDrive/Documentos/GitHub/Programacion-de-Materiales/Materiales/Content/PistolaCharretoons/base_normal.uasset",
 				"C:/Users/jhona/OneDrive/Documentos/GitHub/Programacion-de-Materiales/Materiales/Content/PistolaCharretoons/base_roughness.uasset",
 				"C:/Users/jhona/OneDrive/Documentos/GitHub/Programacion-de-Materiales/Materiales/Content/PistolaCharretoons/drakefire_pistol_low.uasset",
-				"C:/Users/jhona/OneDrive/Documentos/GitHub/Programacion-de-Materiales/Materiales/Content/PistolaCharretoons/ORM.uasset"
+				"C:/Users/jhona/OneDrive/Documentos/GitHub/Programacion-de-Materiales/Materiales/Content/PistolaCharretoons/ORM.uasset",
+				"C:/Users/jhona/OneDrive/Documentos/GitHub/Programacion-de-Materiales/Materiales/Content/Funciones/MF_CTextMapAdjustment.uasset",
+				"C:/Users/jhona/OneDrive/Documentos/GitHub/Programacion-de-Materiales/Materiales/Content/M_SimplePBR.uasset"
 			]
 		}
 	]
